@@ -1,3 +1,6 @@
+- Fixed/adjusted for modern CC.
+
+
 bto_advanced_USBIR_cmd
 
 ビット・トレード・ワン社提供の、C#言語で記述された
